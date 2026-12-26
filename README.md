@@ -61,7 +61,7 @@ Copy this repository into your global skills directory:
 - **Windows**: `%USERPROFILE%\.gemini\config\skills\x-post-optimizer\`
 
 ```bash
-git clone https://github.com/Ambrose-Zhang/x-post-optimizer.git ~/.gemini/config/skills/x-post-optimizer
+git clone https://github.com/ponygo418/x-post-optimizer.git ~/.gemini/config/skills/x-post-optimizer
 ```
 
 ### 2. Claude Code / Cursor / Codex (Project or User Skills)
@@ -70,10 +70,10 @@ Clone into your agent's skills folder:
 
 ```bash
 # User-level (Claude Code)
-git clone https://github.com/Ambrose-Zhang/x-post-optimizer.git ~/.claude/skills/x-post-optimizer
+git clone https://github.com/ponygo418/x-post-optimizer.git ~/.claude/skills/x-post-optimizer
 
 # Or workspace-level (shared with a team)
-git clone https://github.com/Ambrose-Zhang/x-post-optimizer.git .agents/skills/x-post-optimizer
+git clone https://github.com/ponygo418/x-post-optimizer.git .agents/skills/x-post-optimizer
 ```
 
 ### 3. Optional Companion Skill: `humanizer`
