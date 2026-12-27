@@ -79,6 +79,14 @@ Reference library for `x-post-optimizer` (Step 3 format selection, Step 4 drafti
 - **`quote-angle`** (preferred for small-account reach): Never summarize the quoted post. Line 1 delivers the missing variable, counter-example, or your own number + 1 boundary condition + 1 sharp question.
 - **`value-reply`**: Sentence 1 adds a specific number or edge case the OP omitted. Sentence 2 names where the OP is still right (non-combative, maximizes odds of an OP reply). Never write `Exactly`, `This!`, `100%`, or `Great post!`.
 
+### 11. `sharp-edge` (Best for Quote-Tweets & High-Friction Debates)
+- **When to use**: The draft touches an industry incentive clash, a polite consensus everyone repeats, or a tradeoff where smart practitioners split into two camps.
+- **Skeleton**:
+  - Line 1: Lead with the hard fact or tension directly—no hedging ("maybe", "some argue").
+  - Turn: Name the uncomfortable incentive or blunt consequence everyone normally softens (still strictly grounded in the Fact Sheet).
+  - Close: Force a clean either/or choice or challenge the reader's default stance (*"Which actually matters more: X or Y?"* / *"Tell me where that assumption fails."*).
+- **Guardrail**: Sharp on ideas, institutions, and incentives; zero personal attacks, zero fabricated numbers, zero rage-bait slang.
+
 ---
 
 ## Part 2: Western AI-Slop & Translationese Kill List

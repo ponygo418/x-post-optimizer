@@ -10,7 +10,7 @@ description: >-
   用于优化英文推文、面向欧美受众重写X帖子、把中文/零散笔记转成地道英文推文、拆线程、引转热帖、去AI味润色。
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   target_language: "en"
   target_audience: "US & European X/Twitter"
 ---
@@ -80,6 +80,7 @@ Tag up to 3 primary bottlenecks using the codes below (algorithm details in [ref
 | `translationese` | Literal non-native phrasing (`With the rapid development of`, `pain point`, `empower`, `closed loop`) | Rewrite directly in crisp Anglo-Saxon builder English |
 | `hype-bro` | Inflated adjectives (`insane`, `revolutionary`, `game-changer`, `mind-blowing`) that Western tech readers mute on sight | Replace praise with understated, verifiable specifics |
 | `no-ask` | Pure one-way broadcast with no clear entry point for replies | End with one narrow, falsifiable question or edge-case prompt |
+| `too-safe` | Accurate and polite, but hedges both sides so nobody feels urged to push back or Quote-Tweet | Take one defensible side or surface the core incentive clash / unpopular tradeoff directly from the Fact Sheet |
 | `no-share` | Accurate but has no "copy-link and drop into Slack/Discord" artifact | Compress into a 1-screen receipt, cost breakdown, or decision rule |
 | `wall` | Dense prose block that fails a 2-second mobile scan | One claim per line, clean whitespace, or split into a `thread` |
 | `recap` | Summarizes a launch, paper, or leaderboard everyone already saw | Isolate one overlooked detail and test it with your own math or use case |
@@ -101,6 +102,7 @@ Pick **one** template that fits the facts already in the draft. Do not mash thre
 | Counter-intuitive contradiction between industry habit and reality | `dumb-question` |
 | Pricing, latency, quotas, benchmarks, or unit-economics math | `i-calculated` or `stop-doing-x` |
 | Two legitimate evaluation criteria pointing to opposite winners | `two-scoreboards` |
+| Industry tension, incentive clash, or overrated default worth debating | `sharp-edge` |
 | Choosing between Tool/Model A vs B | `decision-table` |
 | Hands-on migration, optimization, or debugging result | `before-after` |
 | Compact benchmark table, receipt, or cost breakdown worth pasting into Slack | `mini-receipt` |
@@ -126,14 +128,21 @@ Leave missing slots as `[FILL: metric]`. Never pad missing facts with adjectives
    - One claim per line or short 1–2 sentence paragraphs. Avoid dramatic one-word-per-line broetry.
    - Strip external URLs from the main post and put them in **Self-Reply #1** so the main post stays zero-click native.
    - If the draft references real numbers, UI, or code, include a 1-line **Visual Receipt suggestion** in Publish Notes (e.g., clean terminal screenshot, pricing table crop, 15s native screen clip—never invent fake screenshots).
-4. **Trigger high-value replies & quote-tweets**:
-   - End with **one specific, low-friction, falsifiable question** (e.g., *"Did I misread the cache pricing?"*, *"Where does this break past 50k RPS?"*, *"Which workload still makes Option B worth 3x?"*).
+4. **Trigger high-value replies & quote-tweets (with controlled conflict)**:
+   - Polite consensus earns passive likes (low weight) or silence. **Productive friction** earns replies and Quote-Tweets—the strongest out-of-network fuel for small accounts—when it stays grounded in the Fact Sheet.
+   - Use **one** conflict lever when the topic supports real debate:
+     - **Incentive clash**: Point out who profits, gets promoted, or keeps power under the current setup.
+     - **Sacred-cow poke**: Push back on a popular narrative, default tool, or PR claim using one cold fact from the draft.
+     - **Forced choice**: Frame an uncomfortable either/or tradeoff where smart practitioners genuinely disagree (e.g., *"inside the lab with leverage vs. outside the lab with zero veto"*).
+     - **Blunt consequence**: Name the quiet downside polite summaries soften, without adding insults or speculation.
+   - End with **one specific, low-friction, falsifiable question** or a mild provocation (e.g., *"Did I misread the cache pricing?"*, *"Where does this break past 50k RPS?"*, *"Which side are you actually betting on: A or B?"*).
    - Never end with `Thoughts?`, `Agree?`, `What do you think?`, or `Am I the only one?`.
+   - **Guardrail (Productive Friction ≠ Rage-Bait)**: Challenge **claims, incentives, pricing, benchmarks, and institutional decisions**. Never attack named individuals personally, invent outrage, or exaggerate facts to bait anger (mutes/blocks kill reach).
 5. **Zero spam & negative-signal hygiene**:
    - Default to **0 hashtags** and **0 decorative emojis** (unless the author's original style deliberately uses one).
    - Max **1 `@handle`**, only when the post is explicitly about or asking that account. Use `@grok` only for a concrete, verifiable public-fact check.
 6. **Mode-specific shapes**:
-   - `optimize`: Deliver **Main Post A** (highest reply + share potential) and **Alternative B** (a genuinely different template/angle, not a synonym swap).
+   - `optimize`: Deliver **Main Post A** (sharp, balanced highest share + reply potential) and **Alternative B** (a genuinely different template/angle; **when the topic has natural controversy, make Alternative B the higher-friction `sharp-edge` take** that takes a clearer stance to spark debate and Quote-Tweets).
    - `thread`: Post 1 must stand alone if nobody clicks through; each self-reply adds exactly one new block of proof.
    - `quote`: Never summarize the quoted post; open directly with the missing variable, edge case, or your own number.
    - `reply`: Must add a new data point, correction, or boundary condition where the OP is still right. Explicitly note that replies have narrower reach than Quote-Tweets or originals.
@@ -166,7 +175,7 @@ Score **Main Post A** internally before delivering. If total `< 75`, any single 
 | **Hook (Above the Fold)** | 20 | Lines 1–2 name concrete entities + stark contrast, number, or "stop doing X" | Throat-clearing, vague pronoun, or buried payoff |
 | **Specificity** | 20 | 2+ locked numbers, names, or concrete boundaries from the Fact Sheet; zero fabrication | Adjectives without evidence (or any invented stat → auto 0) |
 | **Scan & Dwell** | 15 | Clean line rhythm, zero-click native (links moved to reply), easy 2-second scan | Wall of text or raw external link in main post |
-| **Reply & Share Pull** | 15 | Narrow, falsifiable closing question or standalone Slack-worthy receipt/table | Dead-end statement or `Thoughts?` |
+| **Reply & Share Pull** | 15 | Narrow, falsifiable closing question, defensible tension/tradeoff, or standalone Slack-worthy receipt/table | Dead-end statement, polite fence-sitting, or `Thoughts?` |
 | **Stranger Test** | 15 | Hide the handle and a cold US/EU reader understands the exact debate in 3 seconds | Relies on prior post or unexplained insider jargon |
 | **Native Human Voice** | 15 | Passed `humanizer`; idiomatic US/EU tone with zero AI tells or translationese | Noticeable LLM cadence, hype-bro filler, or Chinglish |
 
@@ -195,5 +204,5 @@ Keep the response crisp and ready to paste:
 4. **Original & Quote priority**: When the user wants reach, ship an original post or Quote-Tweet—not a low-reach reply.
 5. **Concentrate momentum**: Put all strength into one main post; move links and secondary proof into self-replies.
 6. **Stranger test**: Hide the username—the first two lines must still make complete sense to a cold US/EU reader.
-7. **Zero personal attacks or bait**: Challenge claims, benchmarks, pricing, and design choices—never attack individuals or use cheap engagement bait.
+7. **Productive conflict, zero personal attacks**: Challenge claims, incentives, benchmarks, pricing, and design choices sharply to invite debate—never attack individuals, fabricate outrage, or use cheap engagement bait.
 8. **Mandatory `humanizer` gate**: Never ship copy that still carries LLM phrasing, LinkedIn-bro clichés, or literal translationese.
