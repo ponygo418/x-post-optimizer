@@ -38,6 +38,11 @@ Reference notes for `x-post-optimizer` grounded in X's open-sourced recommendati
   3. **Engagement bait** (`Like if you agree`, `Drop a 🔥`, `Comment "SEND" and I'll DM you`).
   4. **Burst-posting** multiple standalone tweets inside the same hour (triggers author diversity dampening and annoys followers).
 
+### Productive Friction vs. Rage-Bait (The Reply/Mute Line)
+- **Too safe** (polite, hedged both sides) → earns silence or low-weight likes. Small accounts stall.
+- **Productive friction** (sharp, fact-backed claim about incentives, tradeoffs, or uncomfortable consequences) → earns **multi-turn Replies and Quote-Tweets** from peers who want to push back, refine, or defend their side.
+- **Cheap rage-bait** (personal insults, exaggerated facts, fake outrage) → earns **Mutes, Blocks, and Reports**, which tank distribution far harder than replies help it.
+
 ---
 
 ## 3. US & European Audience Execution Rules
